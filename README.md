@@ -1,9 +1,5 @@
 # Restro — Premium Restaurant Landing Page
 
-Rekonstruksi 1:1 landing page restoran [restroe.com](https://restroe.com/) menggunakan **React 19**, **Vite**, **Tailwind CSS v4**, **Motion** dan **Lenis**. Satu halaman, responsif dari ponsel 320px hingga layar 2560px, lengkap dengan animasi saat scroll dan smooth scrolling.
-
-> Desain asli: [GreatStack](https://greatstack.dev). Proyek ini merekonstruksi tampilan dan perilakunya memakai aset yang disediakan.
-
 ## Fitur
 
 - **12 section**: Navbar, Hero, About, Stats, Dishes, Features, Booking Process, Opening Time, Testimonials, FAQ, CTA, Footer.
